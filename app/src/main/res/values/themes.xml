@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="clay_bg">#FFF8EBDD</color>
+    <color name="clay_icon_bg">#FFF6C9A6</color>
+
+    <style name="Theme.WarmClay" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/clay_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
